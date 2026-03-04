@@ -29,7 +29,7 @@ namespace ConversorMoeda
             try
             {
                 valorReal = float.Parse(txtReal.Text);
-                resultadoDolar = valorReal * 5.21f;
+                resultadoDolar = valorReal / 5.21f;
                 txtDolar.Text = resultadoDolar.ToString("F2"); 
             }
             catch (FormatException)
